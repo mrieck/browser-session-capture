@@ -1,0 +1,13 @@
+# Session files
+browser_session.json
+google_storage_state.json
+*_storage_state.json
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
